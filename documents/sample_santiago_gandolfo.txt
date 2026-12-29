@@ -1,0 +1,23 @@
+Santiago Gandolfo is a Game Developer specialized in user interfaces (UI). He lives in Buenos Aires, Argentina. He speaks native Spanish and advanced English.
+
+Current job: Santiago has worked at Globant as a Game Developer (UI) since March 2022. He builds user interfaces for a AAA sports game franchise on PlayStation and Xbox, using C++ and Lua on a proprietary engine.
+
+At Globant, Santiago builds menus, HUD, pop-ups, and store and battle pass screens. He creates UI components that other developers reuse, and he connects the UI to backend services to display data and send player actions.
+
+At Globant, since 2025, Santiago has planned the implementation of the features he owns. He writes technical specifications, breaks work down into tasks, estimates time and acts as the technical point of contact. He coordinates with Product, UX and Management.
+
+At Globant, Santiago also debugs and fixes UI issues, optimizes performance and refactors legacy code.
+
+Sneaky Pirates is an online multiplayer game made with Unity and C#, released on Steam in Early Access in 2025. Santiago started the project with two other people in 2020, and the team grew to five members. He programmed prototypes and basic systems, and fixed bugs. He also took part in design, art and music decisions and in creating the Steam page.
+
+The Office Mask is a game made with Godot for Global Game Jam 2026. Santiago programmed character movement, object interaction and scene changes. It was his first project with Godot.
+
+MacWire is a platformer made in three days with Unity and C# for Global Game Jam 2020. Santiago took part in the game mechanics and the level design.
+
+The Encounter Table is a web app that helps Dungeon Masters balance D&D encounters. Santiago designed the mathematical model and the balance rules, and validated the results with his own calculations. Claude Code wrote the code, in JavaScript.
+
+This document assistant is a personal project from 2025, made with Python and Sentence Transformers. Santiago built it with AI assistance to learn how semantic search and RAG work.
+
+Technical skills: Santiago programs in C++, C#, Lua and ActionScript 3. He uses Unity and has basic knowledge of Godot. His tools include Perforce, Git, Jira and Claude Code.
+
+Education: Santiago completed a course in Networked Video Game Development at UTN in 2017 and a Diploma in Video Game Development at UTN in 2015.

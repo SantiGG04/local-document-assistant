@@ -1,0 +1,11 @@
+# Generated cache: it stores the full text of the documents
+cache_fragments.json
+cache_embeddings.npy
+
+# Personal documents: only the sample is published
+documents/*
+!documents/sample_santiago_gandolfo.txt
+
+__pycache__/
+.venv/
+venv/

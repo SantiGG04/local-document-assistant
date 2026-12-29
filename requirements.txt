@@ -1,0 +1,5 @@
+numpy
+openai
+PyMuPDF>=1.24.3
+python-docx
+sentence-transformers
