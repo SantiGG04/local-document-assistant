@@ -1,6 +1,6 @@
 Santiago Gandolfo is a Game Developer specialized in user interfaces (UI). He lives in Buenos Aires, Argentina. He speaks native Spanish and advanced English.
 
-Current job: Santiago has worked at Globant as a Game Developer (UI) since March 2022. He builds user interfaces for a AAA sports game franchise on PlayStation and Xbox, using C++ and Lua on a proprietary engine.
+Current job: Santiago has worked at Globant as a Game Developer (UI) since May 2022. He builds user interfaces for a AAA sports game franchise on PlayStation and Xbox, using C++ and Lua on a proprietary engine.
 
 At Globant, Santiago builds menus, HUD, pop-ups, and store and battle pass screens. He creates UI components that other developers reuse, and he connects the UI to backend services to display data and send player actions.
 
